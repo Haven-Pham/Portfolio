@@ -125,6 +125,22 @@ window.PORTFOLIO_RECORDS = {
       "number": "02"
     },
     {
+      "id": "procurement-tower",
+      "category": "supply",
+      "icon": "⊠",
+      "chips": [
+        "dbt · DuckDB",
+        "LightGBM",
+        "Power BI · DAX",
+        "Procurement"
+      ],
+      "status": "completed",
+      "documentFile": null,
+      "githubUrl": "https://github.com/Haven-Pham/procurement-logistics-control-tower",
+      "demoUrl": null,
+      "number": "03"
+    },
+    {
       "id": "fnb-supply-chain",
       "category": "supply",
       "icon": "◈",
@@ -138,7 +154,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/fnb-supply-chain-analytics",
       "demoUrl": null,
-      "number": "03"
+      "number": "04"
     },
     {
       "id": "transport-otif",
@@ -154,7 +170,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/transport-logistics-otif-analytics",
       "demoUrl": null,
-      "number": "04"
+      "number": "05"
     },
     {
       "id": "taiwan-trade",
@@ -170,7 +186,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis",
       "demoUrl": "https://haven-pham.github.io/taiwan-trade-supply-chain-analysis/",
-      "number": "05"
+      "number": "06"
     },
     {
       "id": "demand-inventory",
@@ -186,7 +202,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/demand-forecasting-inventory-optimization",
       "demoUrl": null,
-      "number": "06"
+      "number": "07"
     },
     {
       "id": "network-design",
@@ -202,7 +218,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/taiwan-distribution-network-optimization",
       "demoUrl": "https://haven-pham.github.io/taiwan-distribution-network-optimization/",
-      "number": "07"
+      "number": "08"
     },
     {
       "id": "olist-dbt",
@@ -218,7 +234,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/olist-delivery-analytics-dbt",
       "demoUrl": "https://haven-pham.github.io/olist-delivery-analytics-dbt/",
-      "number": "08"
+      "number": "09"
     },
     {
       "id": "protosetfit",
@@ -234,7 +250,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/ProtoSetFit",
       "demoUrl": null,
-      "number": "09"
+      "number": "10"
     },
     {
       "id": "fastfit",
@@ -249,7 +265,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": null,
       "demoUrl": null,
-      "number": "10"
+      "number": "11"
     },
     {
       "id": "ecommerce-cohort",
@@ -262,7 +278,7 @@ window.PORTFOLIO_RECORDS = {
         "pytest · CI"
       ],
       "status": "completed",
-      "number": "11",
+      "number": "12",
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/ecommerce-cohort-retention-analysis",
       "demoUrl": null
@@ -281,7 +297,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/product-funnel-conversion-analysis",
       "demoUrl": null,
-      "number": "12"
+      "number": "13"
     },
     {
       "id": "journey-sankey",
@@ -297,7 +313,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/customer-journey-sankey-analysis",
       "demoUrl": null,
-      "number": "13"
+      "number": "14"
     },
     {
       "id": "channel-pareto",
@@ -313,7 +329,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/marketing-channel-pareto-analysis",
       "demoUrl": null,
-      "number": "14"
+      "number": "15"
     },
     {
       "id": "abc-customers",
@@ -329,7 +345,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/abc-customer-profit-analysis",
       "demoUrl": null,
-      "number": "15"
+      "number": "16"
     },
     {
       "id": "rfm-segmentation",
@@ -345,7 +361,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/rfm-customer-segmentation",
       "demoUrl": null,
-      "number": "16"
+      "number": "17"
     },
     {
       "id": "market-basket",
@@ -361,7 +377,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/market-basket-analysis",
       "demoUrl": null,
-      "number": "17"
+      "number": "18"
     },
     {
       "id": "netflix-eda",
@@ -377,7 +393,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/netflix-content-eda",
       "demoUrl": null,
-      "number": "18"
+      "number": "19"
     },
     {
       "id": "otd-issue-tree",
@@ -393,7 +409,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/otd-decline-issue-tree",
       "demoUrl": null,
-      "number": "19"
+      "number": "20"
     },
     {
       "id": "sql",
@@ -405,7 +421,7 @@ window.PORTFOLIO_RECORDS = {
         "Window Functions"
       ],
       "status": "starter",
-      "number": "20",
+      "number": "21",
       "documentFile": "projects/sql_supply_chain_starter.zip",
       "githubUrl": "https://github.com/Haven-Pham/Portfolio/tree/main/projects/sql_supply_chain_starter",
       "demoUrl": null
@@ -906,6 +922,13 @@ window.PORTFOLIO_I18N = {
         "goal": "Show a planning team which chips to chase first, how to share scarce parts before paying to expedite, how much safety stock supplier unreliability costs, and where cash sits in slow-moving stock.",
         "methods": "Recursive SQL BOM explosion reconciled with Python; time-phased MRP with MOQ and order-multiple rules; three allocation rules on the same supply; safety stock split into demand and lead-time parts; a 156-week simulation of four policies across 20 paired random seeds.",
         "evidence": "Allocating by throughput per bottleneck chip unlocks NT$3.29M more revenue than first-come allocation with no extra spend, and four chips block all primary-blocked revenue. Supplier lead-time risk drives 70% of safety stock. Across 20 seeds one policy maximises fill rate and another runs about 2.8 fewer inventory days; neither wins both. The plant is a model, so these are comparisons, not a company's results."
+      },
+      "procurement-tower": {
+        "title": "Where Procurement Spend Meets Late Deliveries: A Procurement & Logistics Control Tower",
+        "description": "Real USAID data on $1.63B of HIV and malaria commodities shipped to 43 countries, 2006–2015: a tested dbt pipeline, SQL analyses, two LightGBM models and a Power BI control tower.",
+        "goal": "Show a procurement team where the money and the delays sit, whether the Incoterm or the route is to blame, what moving air freight to surface would save, and whether late deliveries can be flagged in advance.",
+        "methods": "dbt + DuckDB pipeline with 61 data tests, reconciled to the source file; 13 SQL analyses, with Mantel–Haenszel stratification for the Incoterm question; LightGBM freight and late-risk models on a time split (train to 2012, test 2013–2015), each against a simple baseline; a Power BI project in TMDL with 39 DAX measures, a calculation group, a field parameter, what-if parameters and row-level security; an Excel workbook and CI.",
+        "evidence": "Regional warehouses carry 67% of spend and were late 16.2% of the time against 6.8% for direct drops, and accounted for 80% of late shipments in 2013–2015. Moving the top quarter of air shipments to surface saves about $600K a year for about 57 extra late shipments over 10 years. An apparent DDP delay effect disappears once country is held equal, because 94% of DDP shipments go to South Africa. The freight model halves the error of a rate card (37% vs 58% median error); the late-risk model does not beat a simple lane rule, and the write-up says so. No row-level data is published (CC BY-ND)."
       },
       "fnb-supply-chain": {
         "title": "F&B Supply Chain Analytics: NordFresh Distribution",
@@ -1544,6 +1567,13 @@ window.PORTFOLIO_I18N = {
         "methods": "Phân rã BOM bằng SQL đệ quy, đối chiếu với Python; MRP theo tuần với quy tắc MOQ và bội số đặt hàng; ba quy tắc phân bổ trên cùng một nguồn cung; tách tồn kho an toàn thành phần do nhu cầu và phần do thời gian giao hàng; mô phỏng 156 tuần cho bốn chính sách với 20 seed ngẫu nhiên ghép cặp.",
         "evidence": "Phân bổ theo doanh thu trên mỗi chip nút thắt mở khóa thêm 3,29 triệu Đài tệ doanh thu so với phân bổ theo thứ tự đặt hàng, không tốn thêm chi phí; bốn con chip chặn toàn bộ doanh thu bị chặn chính. Rủi ro thời gian giao hàng của nhà cung cấp chiếm 70% tồn kho an toàn. Qua 20 seed, một chính sách cho tỷ lệ đáp ứng cao nhất, chính sách khác giảm khoảng 2,8 ngày tồn kho; không chính sách nào thắng cả hai. Nhà máy là mô hình, nên đây là so sánh chứ không phải kết quả của một công ty."
       },
+      "procurement-tower": {
+        "title": "Chi tiêu mua hàng gặp giao hàng trễ: Control Tower cho mua hàng và logistics",
+        "description": "Dữ liệu thật của USAID về 1,63 tỷ USD thuốc HIV và sốt rét gửi tới 43 nước, 2006–2015: pipeline dbt có kiểm thử, phân tích SQL, hai mô hình LightGBM và control tower trên Power BI.",
+        "goal": "Cho bộ phận mua hàng thấy tiền và độ trễ nằm ở đâu, lỗi do Incoterm hay do tuyến, chuyển hàng air sang đường bộ hoặc đường biển tiết kiệm bao nhiêu, và có thể cảnh báo lô trễ từ trước hay không.",
+        "methods": "Pipeline dbt + DuckDB với 61 kiểm thử dữ liệu, đối soát với file gốc; 13 phân tích SQL, phân tầng Mantel–Haenszel cho câu hỏi Incoterm; mô hình LightGBM cho cước và rủi ro trễ, chia theo thời gian (huấn luyện đến 2012, kiểm tra 2013–2015), luôn so với baseline đơn giản; project Power BI dạng TMDL với 39 measure DAX, calculation group, field parameter, tham số what-if và bảo mật theo dòng; file Excel và CI.",
+        "evidence": "Kho trung chuyển khu vực chiếm 67% chi tiêu, trễ 16,2% so với 6,8% của hàng giao thẳng, và gây ra 80% số lô trễ giai đoạn 2013–2015. Chuyển 1/4 số lô air tiết kiệm nhất sang đường bộ hoặc đường biển tiết kiệm khoảng 600 nghìn USD mỗi năm, đổi lại khoảng 57 lô trễ thêm trong 10 năm. DDP trông như gây trễ, nhưng 94% lô DDP đi Nam Phi; cố định quốc gia thì chênh lệch biến mất. Mô hình cước giảm sai số so với bảng giá (trung vị 37% so với 58%); mô hình rủi ro trễ không thắng quy tắc theo tuyến, và báo cáo ghi rõ điều đó. Không công khai dữ liệu từng dòng (giấy phép CC BY-ND)."
+      },
       "fnb-supply-chain": {
         "title": "Phân tích chuỗi cung ứng F&B: NordFresh Distribution",
         "description": "Phân tích trọn vẹn 2.200 dòng đơn hàng và 5.040 bản ghi tồn kho qua 8 nhà cung cấp và 5 trung tâm phân phối.",
@@ -2181,6 +2211,13 @@ window.PORTFOLIO_I18N = {
         "methods": "以遞迴 SQL 展開 BOM 並與 Python 對帳；含 MOQ 與訂購倍數規則的分期 MRP；在相同供給下比較三種分配規則；將安全庫存拆為需求與交期兩部分；以 20 組配對隨機種子模擬四種策略 156 週。",
         "evidence": "依瓶頸晶片的單位產出分配，比先到先分多釋放新台幣 329 萬元營收，且不需額外支出；四顆晶片卡住全部主要受阻營收。供應商交期風險占安全庫存的 70%。在 20 組種子下，一種策略的訂單滿足率最高，另一種約少 2.8 天庫存，沒有策略能兩者兼得。工廠為模型，因此結果屬方案比較，而非特定公司的實績。"
       },
+      "procurement-tower": {
+        "title": "採購金額與交貨延遲的交會：採購與物流控制塔",
+        "description": "以 USAID 真實資料分析 2006–2015 年運往 43 國、總值 16.3 億美元的愛滋病與瘧疾醫療物資：含測試的 dbt 資料管線、SQL 分析、兩個 LightGBM 模型與 Power BI 控制塔。",
+        "goal": "讓採購團隊看清金額與延遲集中在哪裡、問題出在貿易條件還是運輸路線、空運改海陸運能省多少，以及能否事先預警延遲貨件。",
+        "methods": "dbt + DuckDB 資料管線，含 61 項資料測試並與原始檔對帳；13 項 SQL 分析，以 Mantel–Haenszel 分層檢驗貿易條件；LightGBM 運費與延遲風險模型採時間切分（訓練至 2012 年，測試 2013–2015 年），並與簡單基準比較；Power BI 專案以 TMDL 撰寫，含 39 個 DAX 量值、計算群組、欄位參數、模擬參數與列層級安全性；另有 Excel 工作簿與 CI。",
+        "evidence": "區域配銷中心占採購金額 67%，延遲率 16.2%，高於直送的 6.8%，並造成 2013–2015 年 80% 的延遲貨件。把節省最多的四分之一空運改走海陸運，每年約省 60 萬美元，代價是十年約多 57 批延遲。DDP 看似造成延遲，但 94% 的 DDP 貨件運往南非，固定國家後差異即消失。運費模型的誤差低於費率表（中位誤差 37% 對 58%）；延遲風險模型未勝過簡單的航線規則，報告如實說明。依 CC BY-ND 授權，不公開逐筆資料。"
+      },
       "fnb-supply-chain": {
         "title": "食品飲料供應鏈分析：NordFresh Distribution",
         "description": "端到端分析 8 家供應商、5 個配送中心的 2,200 筆訂單與 5,040 筆庫存快照。",
@@ -2817,6 +2854,13 @@ window.PORTFOLIO_I18N = {
         "goal": "协助生管团队判断应优先追哪些芯片、在付费催料前如何分配稀缺料件、供应商交期不稳造成多少安全库存成本，以及资金卡在哪些呆滞料。",
         "methods": "以递归 SQL 展开 BOM 并与 Python 对账；含 MOQ 与订购倍数规则的分期 MRP；在相同供给下比较三种分配规则；将安全库存拆为需求与交期两部分；以 20 组配对随机种子模拟四种策略 156 周。",
         "evidence": "按瓶颈芯片的单位产出分配，比先到先分多释放新台币 329 万元营收，且无需额外支出；四颗芯片卡住全部主要受阻营收。供应商交期风险占安全库存的 70%。在 20 组种子下，一种策略的订单满足率最高，另一种约少 2.8 天库存，没有策略能两者兼得。工厂为模型，因此结果属方案比较，而非特定公司的实绩。"
+      },
+      "procurement-tower": {
+        "title": "采购金额与交货延迟的交汇：采购与物流控制塔",
+        "description": "以 USAID 真实数据分析 2006–2015 年运往 43 国、总值 16.3 亿美元的艾滋病与疟疾医疗物资：含测试的 dbt 数据管道、SQL 分析、两个 LightGBM 模型与 Power BI 控制塔。",
+        "goal": "让采购团队看清金额与延迟集中在哪里、问题出在贸易条件还是运输路线、空运改海陆运能省多少，以及能否事先预警延迟货件。",
+        "methods": "dbt + DuckDB 数据管道，含 61 项数据测试并与原始文件对账；13 项 SQL 分析，以 Mantel–Haenszel 分层检验贸易条件；LightGBM 运费与延迟风险模型采用时间切分（训练至 2012 年，测试 2013–2015 年），并与简单基准比较；Power BI 项目以 TMDL 编写，含 39 个 DAX 度量值、计算组、字段参数、模拟参数与行级安全性；另有 Excel 工作簿与 CI。",
+        "evidence": "区域配送中心占采购金额 67%，延迟率 16.2%，高于直送的 6.8%，并造成 2013–2015 年 80% 的延迟货件。把节省最多的四分之一空运改走海陆运，每年约省 60 万美元，代价是十年约多 57 批延迟。DDP 看似造成延迟，但 94% 的 DDP 货件运往南非，固定国家后差异即消失。运费模型的误差低于费率表（中位误差 37% 对 58%）；延迟风险模型未胜过简单的航线规则，报告如实说明。依 CC BY-ND 授权，不公开逐条数据。"
       },
       "fnb-supply-chain": {
         "title": "食品饮料供应链分析：NordFresh Distribution",

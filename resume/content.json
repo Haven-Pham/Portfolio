@@ -152,12 +152,12 @@
         ]
       },
       {
-        "id": "olist-dbt",
-        "title": "Late-Delivery Analytics Warehouse (Olist orders)",
-        "tools": "SQL, dbt, DuckDB",
+        "id": "procurement-tower",
+        "title": "Procurement & Logistics Control Tower (USAID shipment data)",
+        "tools": "dbt, DuckDB, LightGBM, Power BI (DAX, TMDL)",
         "bullets": [
-          "Built a tested warehouse (21 dbt models, 67 tests) on about 100,000 real orders and answered the questions in SQL.",
-          "Late orders were 7% of reviewed orders but 33% of low reviews; a backtest rejected simply shortening promises."
+          "Built a tested dbt pipeline (61 tests), SQL analyses, two LightGBM models and a Power BI semantic model (39 DAX measures, calculation group, row-level security) on $1.63B of real shipments to 43 countries.",
+          "Found regional warehouses carried 67% of spend and 80% of recent late deliveries; a model-priced air-to-surface shift saves about $600K a year."
         ]
       },
       {
@@ -175,8 +175,7 @@
         "tools": "Python, LightGBM, simulation, pytest",
         "bullets": [
           "Backtested LightGBM against simple methods on 3,049 products over 52 weeks and simulated weekly replenishment with lost sales.",
-          "At a 95% fill rate, LightGBM needed 10.7% less stock than a textbook policy (8–11% across three stores); a second week of lead time added 47–50%.",
-          "Found that calibrated quantile models and ABC service tiers both needed more stock than simpler alternatives."
+          "At a 95% fill rate, LightGBM needed 10.7% less stock than a textbook policy (8–11% across three stores); a second week of lead time added 47–50%."
         ]
       },
       {
@@ -390,12 +389,12 @@
         ]
       },
       {
-        "id": "olist-dbt",
-        "title": "Kho dữ liệu phân tích giao trễ (đơn hàng Olist)",
-        "tools": "SQL, dbt, DuckDB",
+        "id": "procurement-tower",
+        "title": "Control Tower mua hàng & logistics (dữ liệu lô hàng USAID)",
+        "tools": "dbt, DuckDB, LightGBM, Power BI (DAX, TMDL)",
         "bullets": [
-          "Xây kho dữ liệu có kiểm thử (21 model dbt, 67 test) trên khoảng 100.000 đơn hàng thật và phân tích bằng SQL.",
-          "Đơn trễ chiếm 7% số đơn có đánh giá nhưng 33% đánh giá xấu; backtest cho thấy không thể chỉ đơn giản rút ngắn ngày hẹn."
+          "Pipeline dbt (61 test), SQL, hai mô hình LightGBM, Power BI (39 measure DAX, calculation group, RLS) trên 1,63 tỷ USD hàng.",
+          "Kho khu vực chiếm 67% chi tiêu, 80% lô trễ gần đây; chuyển bớt air sang đường bộ/biển tiết kiệm ~600 nghìn USD/năm."
         ]
       },
       {
@@ -413,8 +412,7 @@
         "tools": "Python, LightGBM, mô phỏng, pytest",
         "bullets": [
           "Backtest LightGBM với các phương pháp đơn giản trên 3.049 mặt hàng trong 52 tuần và mô phỏng bổ sung hàng hằng tuần có mất doanh số.",
-          "Ở mức đáp ứng 95%, LightGBM cần ít hơn 10,7% tồn kho so với công thức sách giáo khoa (8–11% trên ba cửa hàng); thêm một tuần lead time làm tồn kho tăng 47–50%.",
-          "Chỉ ra mô hình phân vị đã hiệu chuẩn và mức phục vụ theo ABC đều cần nhiều tồn kho hơn các cách đơn giản hơn."
+          "Ở mức đáp ứng 95%, LightGBM cần ít hơn 10,7% tồn kho so với công thức sách giáo khoa (8–11% trên ba cửa hàng); thêm một tuần lead time làm tồn kho tăng 47–50%."
         ]
       },
       {
@@ -627,12 +625,12 @@
         ]
       },
       {
-        "id": "olist-dbt",
-        "title": "延遲交貨分析資料倉儲（Olist 訂單）",
-        "tools": "SQL、dbt、DuckDB",
+        "id": "procurement-tower",
+        "title": "採購與物流控制塔（USAID 貨運資料）",
+        "tools": "dbt、DuckDB、LightGBM、Power BI（DAX、TMDL）",
         "bullets": [
-          "以約 100,000 筆真實訂單建構經測試的資料倉儲（21 個 dbt 模型、67 項測試），並以 SQL 完成分析。",
-          "延遲訂單占有評價訂單的 7%，卻占低評價的 33%；回測顯示承諾交期無法直接縮短。"
+          "以 16.3 億美元、運往 43 國的真實貨件建立含 61 項測試的 dbt 資料管線、SQL 分析、兩個 LightGBM 模型及 Power BI 語意模型（39 個 DAX 量值、計算群組、列層級安全性）。",
+          "發現區域配銷中心占 67% 採購金額與近年 80% 的延遲；以模型估價的空運改海陸運方案每年約省 60 萬美元。"
         ]
       },
       {
@@ -650,8 +648,7 @@
         "tools": "Python, LightGBM, 模擬, pytest",
         "bullets": [
           "以 52 週回測比較 LightGBM 與簡單方法（3,049 項商品），並模擬含缺貨損失的每週補貨。",
-          "在 95% 滿足率下，LightGBM 所需庫存較教科書政策少 10.7%（三家門市為 8–11%）；前置時間增加一週，庫存增加 47–50%。",
-          "發現已校準的分位數模型與 ABC 服務水準分級，所需庫存皆多於較簡單的做法。"
+          "在 95% 滿足率下，LightGBM 所需庫存較教科書政策少 10.7%（三家門市為 8–11%）；前置時間增加一週，庫存增加 47–50%。"
         ]
       },
       {
@@ -864,12 +861,12 @@
         ]
       },
       {
-        "id": "olist-dbt",
-        "title": "延迟交货分析数据仓库（Olist 订单）",
-        "tools": "SQL、dbt、DuckDB",
+        "id": "procurement-tower",
+        "title": "采购与物流控制塔（USAID 货运数据）",
+        "tools": "dbt、DuckDB、LightGBM、Power BI（DAX、TMDL）",
         "bullets": [
-          "基于约 100,000 条真实订单构建经过测试的数据仓库（21 个 dbt 模型、67 项测试），并用 SQL 完成分析。",
-          "延迟订单占有评价订单的 7%，却占低评价的 33%；回测显示承诺交期无法直接缩短。"
+          "以 16.3 亿美元、运往 43 国的真实货件建立含 61 项测试的 dbt 数据管道、SQL 分析、两个 LightGBM 模型及 Power BI 语义模型（39 个 DAX 度量值、计算组、行级安全性）。",
+          "发现区域配送中心占 67% 采购金额与近年 80% 的延迟；以模型估价的空运改海陆运方案每年约省 60 万美元。"
         ]
       },
       {
@@ -887,8 +884,7 @@
         "tools": "Python, LightGBM, 模拟, pytest",
         "bullets": [
           "以 52 周回测比较 LightGBM 与简单方法（3,049 项商品），并模拟含缺货损失的每周补货。",
-          "在 95% 满足率下，LightGBM 所需库存较教科书策略少 10.7%（三家门店为 8–11%）；提前期增加一周，库存增加 47–50%。",
-          "发现已校准的分位数模型与 ABC 服务水平分级，所需库存均多于较简单的做法。"
+          "在 95% 满足率下，LightGBM 所需库存较教科书策略少 10.7%（三家门店为 8–11%）；提前期增加一周，库存增加 47–50%。"
         ]
       },
       {
