@@ -1,7 +1,7 @@
 """
-Builds the resume in four languages from resume/content.json on top of the
-Jake's Resume (Calibri, A4) Word template, then exports each one to PDF with
-Microsoft Word.
+Builds the resume in four languages from resume/content.json on top of
+resume/template.docx (a Jake's Resume style Calibri A4 template, made by
+resume/make_template.py), then exports each one to PDF with Microsoft Word.
 
     python resume/build_resume.py            build .docx + .pdf for every language
     python resume/build_resume.py --no-pdf   build .docx only
@@ -28,7 +28,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Inches, Pt, Twips, RGBColor
 
 ROOT = Path(__file__).resolve().parent.parent
-TEMPLATE = ROOT.parent / "Resume mẫu" / "Jakes Resume Original" / "Jakes Resume Calibri" / "A4" / "1.TECH-Jakes-Resume-Template-Calibri-A4.docx"
+TEMPLATE = ROOT / "resume" / "template.docx"  # made by resume/make_template.py
 OUT = ROOT / "resume" / "out"
 SITE_OUT = ROOT / "assets" / "resume"
 
