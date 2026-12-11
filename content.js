@@ -93,6 +93,38 @@ window.PORTFOLIO_RECORDS = {
   ],
   "projects": [
     {
+      "id": "semiconductor-bullwhip",
+      "category": "supply",
+      "icon": "≋",
+      "chips": [
+        "Python",
+        "DuckDB SQL",
+        "Statistics",
+        "EN/繁中 dashboard"
+      ],
+      "status": "completed",
+      "documentFile": null,
+      "githubUrl": "https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip",
+      "demoUrl": "https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/",
+      "number": "01"
+    },
+    {
+      "id": "mrp-control-tower",
+      "category": "supply",
+      "icon": "⊟",
+      "chips": [
+        "Python",
+        "Recursive SQL",
+        "MRP · CTB · E&O",
+        "Simulation"
+      ],
+      "status": "completed",
+      "documentFile": null,
+      "githubUrl": "https://github.com/Haven-Pham/taiwan-electronics-mrp-control-tower",
+      "demoUrl": "https://haven-pham.github.io/taiwan-electronics-mrp-control-tower/",
+      "number": "02"
+    },
+    {
       "id": "fnb-supply-chain",
       "category": "supply",
       "icon": "◈",
@@ -106,7 +138,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/fnb-supply-chain-analytics",
       "demoUrl": null,
-      "number": "01"
+      "number": "03"
     },
     {
       "id": "transport-otif",
@@ -122,7 +154,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/transport-logistics-otif-analytics",
       "demoUrl": null,
-      "number": "02"
+      "number": "04"
     },
     {
       "id": "taiwan-trade",
@@ -138,7 +170,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis",
       "demoUrl": "https://haven-pham.github.io/taiwan-trade-supply-chain-analysis/",
-      "number": "03"
+      "number": "05"
     },
     {
       "id": "demand-inventory",
@@ -154,7 +186,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/demand-forecasting-inventory-optimization",
       "demoUrl": null,
-      "number": "04"
+      "number": "06"
     },
     {
       "id": "network-design",
@@ -170,7 +202,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/taiwan-distribution-network-optimization",
       "demoUrl": "https://haven-pham.github.io/taiwan-distribution-network-optimization/",
-      "number": "05"
+      "number": "07"
     },
     {
       "id": "olist-dbt",
@@ -186,7 +218,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/olist-delivery-analytics-dbt",
       "demoUrl": "https://haven-pham.github.io/olist-delivery-analytics-dbt/",
-      "number": "06"
+      "number": "08"
     },
     {
       "id": "protosetfit",
@@ -202,7 +234,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/ProtoSetFit",
       "demoUrl": null,
-      "number": "07"
+      "number": "09"
     },
     {
       "id": "fastfit",
@@ -217,7 +249,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": null,
       "demoUrl": null,
-      "number": "08"
+      "number": "10"
     },
     {
       "id": "ecommerce-cohort",
@@ -230,7 +262,7 @@ window.PORTFOLIO_RECORDS = {
         "pytest · CI"
       ],
       "status": "completed",
-      "number": "09",
+      "number": "11",
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/ecommerce-cohort-retention-analysis",
       "demoUrl": null
@@ -249,7 +281,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/product-funnel-conversion-analysis",
       "demoUrl": null,
-      "number": "10"
+      "number": "12"
     },
     {
       "id": "journey-sankey",
@@ -265,7 +297,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/customer-journey-sankey-analysis",
       "demoUrl": null,
-      "number": "11"
+      "number": "13"
     },
     {
       "id": "channel-pareto",
@@ -281,7 +313,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/marketing-channel-pareto-analysis",
       "demoUrl": null,
-      "number": "12"
+      "number": "14"
     },
     {
       "id": "abc-customers",
@@ -297,7 +329,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/abc-customer-profit-analysis",
       "demoUrl": null,
-      "number": "13"
+      "number": "15"
     },
     {
       "id": "rfm-segmentation",
@@ -313,7 +345,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/rfm-customer-segmentation",
       "demoUrl": null,
-      "number": "14"
+      "number": "16"
     },
     {
       "id": "market-basket",
@@ -329,7 +361,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/market-basket-analysis",
       "demoUrl": null,
-      "number": "15"
+      "number": "17"
     },
     {
       "id": "netflix-eda",
@@ -345,7 +377,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/netflix-content-eda",
       "demoUrl": null,
-      "number": "16"
+      "number": "18"
     },
     {
       "id": "otd-issue-tree",
@@ -361,7 +393,7 @@ window.PORTFOLIO_RECORDS = {
       "documentFile": null,
       "githubUrl": "https://github.com/Haven-Pham/otd-decline-issue-tree",
       "demoUrl": null,
-      "number": "17"
+      "number": "19"
     },
     {
       "id": "sql",
@@ -373,7 +405,7 @@ window.PORTFOLIO_RECORDS = {
         "Window Functions"
       ],
       "status": "starter",
-      "number": "18",
+      "number": "20",
       "documentFile": "projects/sql_supply_chain_starter.zip",
       "githubUrl": "https://github.com/Haven-Pham/Portfolio/tree/main/projects/sql_supply_chain_starter",
       "demoUrl": null
@@ -861,6 +893,20 @@ window.PORTFOLIO_I18N = {
     "dlProject": "DOWNLOAD PROJECT FILE",
     "viewNotebook": "VIEW NOTEBOOK",
     "projectData": {
+      "semiconductor-bullwhip": {
+        "title": "Does the Bullwhip Hit Every Tier? Taiwan Chip and Electronics Supply Chain, 2019–2026",
+        "description": "Official MOPS filings, monthly revenue and MOEA statistics for 35 listed firms in five tiers, reconciled in DuckDB SQL, with a bilingual dashboard.",
+        "goal": "Measure how much each tier amplifies demand, which tier carries the working capital, and whether Taiwan's mandatory monthly revenue warns of inventory build-ups before quarterly balance sheets arrive.",
+        "methods": "Bullwhip ratios and DIO, DSO, DPO and CCC computed in Python and recomputed row by row in SQL; Kruskal-Wallis and Spearman tests across tiers; a strict 2024–2026 out-of-sample test of monthly-revenue signals with firm-cluster bootstrap and Wilson intervals; robustness checks for an AI grouping set after the fact.",
+        "evidence": "30 of 33 firms amplify demand, but the bullwhip gap between tiers is not significant (p = 0.25). What falls tier by tier is the 2022–23 inventory swing: +97 days in IC design against +18.5 at ODM/EMS (p = 0.0003). Monthly revenue roughly doubles the hit rate of inventory-jump alerts, yet every AUC interval includes 0.5, so it is a triage screen, not a forecast."
+      },
+      "mrp-control-tower": {
+        "title": "Shortages and Dead Stock at Once: An MRP and Clear-to-Build Control Tower",
+        "description": "A modelled Taiwan electronics plant driven by the real MOEA cycle: BOM explosion, MRP action messages, clear-to-build allocation, E&O and policy simulation.",
+        "goal": "Show a planning team which chips to chase first, how to share scarce parts before paying to expedite, how much safety stock supplier unreliability costs, and where cash sits in slow-moving stock.",
+        "methods": "Recursive SQL BOM explosion reconciled with Python; time-phased MRP with MOQ and order-multiple rules; three allocation rules on the same supply; safety stock split into demand and lead-time parts; a 156-week simulation of four policies across 20 paired random seeds.",
+        "evidence": "Allocating by throughput per bottleneck chip unlocks NT$3.29M more revenue than first-come allocation with no extra spend, and four chips block all primary-blocked revenue. Supplier lead-time risk drives 70% of safety stock. Across 20 seeds one policy maximises fill rate and another runs about 2.8 fewer inventory days; neither wins both. The plant is a model, so these are comparisons, not a company's results."
+      },
       "fnb-supply-chain": {
         "title": "F&B Supply Chain Analytics: NordFresh Distribution",
         "description": "End-to-end analysis of 2,200 order lines and 5,040 inventory snapshots across 8 suppliers and 5 distribution centres.",
@@ -1484,6 +1530,20 @@ window.PORTFOLIO_I18N = {
     "dlProject": "TẢI FILE DỰ ÁN",
     "viewNotebook": "XEM NOTEBOOK",
     "projectData": {
+      "semiconductor-bullwhip": {
+        "title": "Hiệu ứng bullwhip có tác động đến mọi tầng? Chuỗi cung ứng bán dẫn và điện tử Đài Loan, 2019–2026",
+        "description": "Báo cáo tài chính MOPS, doanh thu tháng và số liệu MOEA chính thức của 35 công ty niêm yết thuộc 5 tầng, đối chiếu bằng DuckDB SQL, kèm dashboard song ngữ.",
+        "goal": "Đo mức khuếch đại nhu cầu của từng tầng, tầng nào gánh vốn lưu động, và liệu doanh thu tháng bắt buộc công bố ở Đài Loan có cảnh báo tồn kho tăng trước khi có bảng cân đối quý hay không.",
+        "methods": "Tính hệ số bullwhip và DIO, DSO, DPO, CCC bằng Python rồi tính lại từng dòng bằng SQL; kiểm định Kruskal-Wallis và Spearman giữa các tầng; kiểm tra ngoài mẫu nghiêm ngặt giai đoạn 2024–2026 cho tín hiệu doanh thu tháng, với bootstrap theo công ty và khoảng Wilson; kiểm tra độ vững cho nhóm AI được phân loại sau khi đã biết kết quả.",
+        "evidence": "30/33 công ty khuếch đại nhu cầu, nhưng chênh lệch bullwhip giữa các tầng không có ý nghĩa thống kê (p = 0,25). Thứ giảm dần theo tầng là biến động tồn kho 2022–23: +97 ngày ở thiết kế IC so với +18,5 ngày ở ODM/EMS (p = 0,0003). Doanh thu tháng giúp tỷ lệ cảnh báo đúng về tồn kho tăng gần gấp đôi, nhưng mọi khoảng tin cậy của AUC đều chứa 0,5, nên đây là công cụ sàng lọc chứ không phải dự báo."
+      },
+      "mrp-control-tower": {
+        "title": "Vừa thiếu hàng vừa tồn đọng: Control Tower cho MRP và Clear-to-Build",
+        "description": "Một nhà máy điện tử Đài Loan được mô hình hóa, chạy theo chu kỳ MOEA thật: phân rã BOM, thông điệp MRP, phân bổ clear-to-build, tồn kho chậm luân chuyển và mô phỏng chính sách.",
+        "goal": "Giúp bộ phận kế hoạch biết nên ưu tiên đuổi chip nào, chia linh kiện khan hiếm thế nào trước khi tốn tiền đẩy nhanh, tồn kho an toàn tốn bao nhiêu vì nhà cung cấp giao không ổn định, và tiền đang nằm ở đâu trong hàng chậm luân chuyển.",
+        "methods": "Phân rã BOM bằng SQL đệ quy, đối chiếu với Python; MRP theo tuần với quy tắc MOQ và bội số đặt hàng; ba quy tắc phân bổ trên cùng một nguồn cung; tách tồn kho an toàn thành phần do nhu cầu và phần do thời gian giao hàng; mô phỏng 156 tuần cho bốn chính sách với 20 seed ngẫu nhiên ghép cặp.",
+        "evidence": "Phân bổ theo doanh thu trên mỗi chip nút thắt mở khóa thêm 3,29 triệu Đài tệ doanh thu so với phân bổ theo thứ tự đặt hàng, không tốn thêm chi phí; bốn con chip chặn toàn bộ doanh thu bị chặn chính. Rủi ro thời gian giao hàng của nhà cung cấp chiếm 70% tồn kho an toàn. Qua 20 seed, một chính sách cho tỷ lệ đáp ứng cao nhất, chính sách khác giảm khoảng 2,8 ngày tồn kho; không chính sách nào thắng cả hai. Nhà máy là mô hình, nên đây là so sánh chứ không phải kết quả của một công ty."
+      },
       "fnb-supply-chain": {
         "title": "Phân tích chuỗi cung ứng F&B: NordFresh Distribution",
         "description": "Phân tích trọn vẹn 2.200 dòng đơn hàng và 5.040 bản ghi tồn kho qua 8 nhà cung cấp và 5 trung tâm phân phối.",
@@ -2107,6 +2167,20 @@ window.PORTFOLIO_I18N = {
     "dlProject": "下載專案檔案",
     "viewNotebook": "查看 Notebook",
     "projectData": {
+      "semiconductor-bullwhip": {
+        "title": "長鞭效應是否衝擊每一層？台灣半導體與電子供應鏈（2019–2026）",
+        "description": "以 MOPS 財報、月營收與經濟部統計處官方資料，涵蓋五個層級 35 家上市櫃公司，並以 DuckDB SQL 對帳，附中英雙語儀表板。",
+        "goal": "衡量各層級放大需求的程度、由哪一層承擔營運資金，以及台灣強制公布的月營收能否在季報資產負債表公布前預警庫存堆積。",
+        "methods": "以 Python 計算長鞭比率與 DIO、DSO、DPO、CCC，並以 SQL 逐列重算；以 Kruskal-Wallis 與 Spearman 檢定層級差異；以 2024–2026 年嚴格樣本外測試檢驗月營收訊號，搭配公司層級 bootstrap 與 Wilson 信賴區間；並對事後設定的 AI 分組做穩健性檢查。",
+        "evidence": "33 家中有 30 家放大需求，但各層級的長鞭差異不顯著（p = 0.25）。真正逐層遞減的是 2022–23 年的庫存擺幅：IC 設計 +97 天，ODM/EMS 僅 +18.5 天（p = 0.0003）。月營收約可使庫存跳升警示的命中率加倍，但所有 AUC 信賴區間皆包含 0.5，因此是初步篩選工具，而非預測模型。"
+      },
+      "mrp-control-tower": {
+        "title": "缺料與呆滯料並存：MRP 與齊料率控制塔",
+        "description": "以真實經濟部景氣循環驅動的台灣電子工廠模型：BOM 展開、MRP 行動訊息、齊料分配、呆滯料與策略模擬。",
+        "goal": "協助生管團隊判斷應優先追哪些晶片、在付費催料前如何分配稀缺料件、供應商交期不穩造成多少安全庫存成本，以及資金卡在哪些呆滯料。",
+        "methods": "以遞迴 SQL 展開 BOM 並與 Python 對帳；含 MOQ 與訂購倍數規則的分期 MRP；在相同供給下比較三種分配規則；將安全庫存拆為需求與交期兩部分；以 20 組配對隨機種子模擬四種策略 156 週。",
+        "evidence": "依瓶頸晶片的單位產出分配，比先到先分多釋放新台幣 329 萬元營收，且不需額外支出；四顆晶片卡住全部主要受阻營收。供應商交期風險占安全庫存的 70%。在 20 組種子下，一種策略的訂單滿足率最高，另一種約少 2.8 天庫存，沒有策略能兩者兼得。工廠為模型，因此結果屬方案比較，而非特定公司的實績。"
+      },
       "fnb-supply-chain": {
         "title": "食品飲料供應鏈分析：NordFresh Distribution",
         "description": "端到端分析 8 家供應商、5 個配送中心的 2,200 筆訂單與 5,040 筆庫存快照。",
@@ -2730,6 +2804,20 @@ window.PORTFOLIO_I18N = {
     "dlProject": "下载项目文件",
     "viewNotebook": "查看 Notebook",
     "projectData": {
+      "semiconductor-bullwhip": {
+        "title": "牛鞭效应是否冲击每一层？台湾半导体与电子供应链（2019–2026）",
+        "description": "以 MOPS 财报、月营收与经济部统计处官方数据，涵盖五个层级 35 家上市柜公司，并以 DuckDB SQL 对账，附中英双语仪表板。",
+        "goal": "衡量各层级放大需求的程度、由哪一层承担营运资金，以及台湾强制公布的月营收能否在季报资产负债表公布前预警库存堆积。",
+        "methods": "以 Python 计算牛鞭比率与 DIO、DSO、DPO、CCC，并以 SQL 逐行重算；以 Kruskal-Wallis 与 Spearman 检验层级差异；以 2024–2026 年严格样本外测试检验月营收信号，搭配公司层级 bootstrap 与 Wilson 置信区间；并对事后设定的 AI 分组做稳健性检查。",
+        "evidence": "33 家中有 30 家放大需求，但各层级的牛鞭差异不显著（p = 0.25）。真正逐层递减的是 2022–23 年的库存摆幅：IC 设计 +97 天，ODM/EMS 仅 +18.5 天（p = 0.0003）。月营收约可使库存跳升预警的命中率翻倍，但所有 AUC 置信区间均包含 0.5，因此是初步筛选工具，而非预测模型。"
+      },
+      "mrp-control-tower": {
+        "title": "缺料与呆滞料并存：MRP 与齐料率控制塔",
+        "description": "以真实经济部景气循环驱动的台湾电子工厂模型：BOM 展开、MRP 行动信息、齐料分配、呆滞料与策略模拟。",
+        "goal": "协助生管团队判断应优先追哪些芯片、在付费催料前如何分配稀缺料件、供应商交期不稳造成多少安全库存成本，以及资金卡在哪些呆滞料。",
+        "methods": "以递归 SQL 展开 BOM 并与 Python 对账；含 MOQ 与订购倍数规则的分期 MRP；在相同供给下比较三种分配规则；将安全库存拆为需求与交期两部分；以 20 组配对随机种子模拟四种策略 156 周。",
+        "evidence": "按瓶颈芯片的单位产出分配，比先到先分多释放新台币 329 万元营收，且无需额外支出；四颗芯片卡住全部主要受阻营收。供应商交期风险占安全库存的 70%。在 20 组种子下，一种策略的订单满足率最高，另一种约少 2.8 天库存，没有策略能两者兼得。工厂为模型，因此结果属方案比较，而非特定公司的实绩。"
+      },
       "fnb-supply-chain": {
         "title": "食品饮料供应链分析：NordFresh Distribution",
         "description": "端到端分析 8 家供应商、5 个配送中心的 2,200 条订单与 5,040 条库存快照。",
